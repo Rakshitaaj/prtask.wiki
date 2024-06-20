@@ -38,12 +38,15 @@ Steps to Follow 😊
 ***
 
 ![image](https://github.com/Rakshitaaj/prtask/assets/105485677/51874856-aebf-4c49-a1ae-30ca2639f51b)
-       * After doing the above process, In GitHub -> Settings⭐ ->Branches -> Add Branch Protection Rule -> In Repository branch patter -<branchname> and give restriction which you want. 
+
+***
+
+* After doing the above process, In GitHub -> Settings⭐ ->Branches -> Add Branch Protection Rule -> In Repository branch patter -<branchname> and give restriction which you want. 
 * After adding rule, go to the terminal and create another branch _"git checkout -b <branchname>"_ .
 * To check✅, whether the branch is moved from main -> <branchname> .
 * After this open the text document and edit [Note📒: The changes in one branch will not change the document in another branch].
 * Using "**git status**" used to verify✅ the text document is modified or not.  
-       * Again, "git add" and " git commit" are  performed,then move to GitHub a pull request will be shown. 
+* Again, "git add" and " git commit" are  performed,then move to GitHub a pull request will be shown. 
 
 ***
  
@@ -52,9 +55,14 @@ Steps to Follow 😊
   
 ![image](https://github.com/Rakshitaaj/prtask/assets/105485677/eef9bdff-0cdd-4250-aa9a-b6f4f993b239)
 
-     Here one can see the merged pull request done after changes done in other branch local repo to chnage it in main repository😊👍
+***
+
+* Here one can see the merged pull request done after changes done in other branch local repo to chnage it in main repository😊👍
 ![image](https://github.com/Rakshitaaj/prtask/assets/105485677/8e5938d1-3d4f-44af-80ed-9ddddbcb461b)
- To learn more view other tasks and projects.........👋👋👋
+
+***
+
+* To learn more view other tasks and projects.........👋👋👋
 
   _**GIT COMMANDS DESCRIPTION🏫**_
   -----------------------------
