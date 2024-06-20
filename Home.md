@@ -21,8 +21,14 @@ Steps to Follow 😊
     > Stage the file using git add
     > Commit the file using git commit
     > If not logged into GitHub, configure your Git credentials:
+
+***
+
           > git config --global user.email <your-github-email>
           > git config --global user.name <your-github-username>
+
+***
+
 * Push to Remote Repository
     > Link to remote repository using git remote add origin <remote-repo-url>
     > Push changes using git push
