@@ -1,33 +1,36 @@
-Welcome to the prtask wiki✌️!
+1. Welcome to the prtask wiki✌️!
 
 This repository is dedicated to my learning journey, focusing on using Git Bash to create pull requests (PRs).
 
 Steps to Follow 😊
 -------------------
-1.Download Git
-2.Install Git on your System
-3.Create a Folder
-    -Right-click and select 'New Folder' or use the Git command mkdir <foldername>
-4.Open the Terminal in the Folder
-    -If created using the mouse, open the terminal in the folder
-    -If created using Git, use cd <foldername>
-5.Initialize Git Repository
-    -Follow the command sequence in the reference image
-    -After git init, create and save a text file in the folder
-6.Check Current Branch
-    -Use git branch to see the current branch
-    -If on 'master', switch to 'main' using git branch -M main
-7.Commit the File
-    -Stage the file using git add
-    -Commit the file using git commit
-    -If not logged into GitHub, configure your Git credentials:
-          git config --global user.email <your-github-email>
-          git config --global user.name <your-github-username>
-8.Push to Remote Repository
-    -Link to remote repository using git remote add origin <remote-repo-url>
-    -Push changes using git push
-9.Verify Changes
-    -Refresh the GitHub repository page to see the created text document
+* Download Git
+* Install Git on your System
+* Create a Folder
+    > Right-click and select 'New Folder' or use the Git command mkdir <foldername>
+* Open the Terminal in the Folder
+    > If created using the mouse, open the terminal in the folder
+    > If created using Git, use cd <foldername>
+* Initialize Git Repository
+    > Follow the command sequence in the reference image
+    > After git init, create and save a text file in the folder
+* Check Current Branch
+    > Use git branch to see the current branch
+    >  If on 'master', switch to 'main' using git branch -M main
+* Commit the File
+    > Stage the file using git add
+    > Commit the file using git commit
+    > If not logged into GitHub, configure your Git credentials:
+          > git config --global user.email <your-github-email>
+          > git config --global user.name <your-github-username>
+* Push to Remote Repository
+    > Link to remote repository using git remote add origin <remote-repo-url>
+    > Push changes using git push
+* Verify Changes
+    > Refresh the GitHub repository page to see the created text document
+
+***
+
 ![image](https://github.com/Rakshitaaj/prtask/assets/105485677/51874856-aebf-4c49-a1ae-30ca2639f51b)
        After doing the above process, In GitHub -> Settings⭐ ->Branches -> Add Branch Protection Rule -> In Repository branch patter -<branchname> and give restriction which you want. After adding rule, go to the terminal and create another branch _"git checkout -b <branchname>"_ .To check✅, whether the branch is moved from main -> <branchname> .After this open the text document and edit [Note📒: The changes in one branch will not change the document in another branch].Using "**git status**" used to verify✅ the text document is modified or not.  
        Again, "git add" and " git commit" are  performed,then move to GitHub a pull request will be shown.  
